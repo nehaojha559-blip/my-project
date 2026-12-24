@@ -129,7 +129,7 @@ nova-bank/
 └── README.md
 ```
 
-*Note: This is an illustrative structure. Your actual folders and filenames may differ.*
+
 
 ## Installation and Setup
 
